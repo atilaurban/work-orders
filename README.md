@@ -8,6 +8,8 @@ Built as a React + TypeScript portfolio project.
 Vite · React 19 · TypeScript (strict) · Tailwind CSS · Vitest + Testing Library
 
 ## Run locally
+```
 cd frontend
 npm install
 npm run dev
+```
