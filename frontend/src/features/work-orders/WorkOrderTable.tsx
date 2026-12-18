@@ -1,4 +1,5 @@
 import type { WorkOrder } from '../../api/types'
+import { StatusBadge } from './StatusBadge'
 
 type Props = {
   orders: WorkOrder[]
@@ -21,7 +22,9 @@ export function WorkOrderTable({ orders }: Props) {
           <tr key={order.id} className="border-b">
             <td className="py-2">{order.code}</td>
             <td className="py-2">{order.title}</td>
-            <td className="py-2">{order.status}</td>
+            <td className="py-2">
+              <StatusBadge status={order.status} />
+            </td>
             <td className="py-2">{order.priority}</td>
             <td className="py-2">
               {new Date(order.dueDate).toLocaleDateString('en-GB')}
