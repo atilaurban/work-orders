@@ -1,4 +1,5 @@
 import { useWorkOrders } from './features/work-orders/useWorkOrders'
+import { WorkOrderTable } from './features/work-orders/WorkOrderTable'
 
 function App() {
   const { data, isPending, isError, error } = useWorkOrders()
@@ -9,13 +10,7 @@ function App() {
   return (
     <main className="p-6">
       <h1 className="text-2xl font-bold">Work Orders</h1>
-      <ul>
-        {data.map((order) => (
-          <li key={order.id}>
-            {order.code} – {order.title}
-          </li>
-        ))}
-      </ul>
+      <WorkOrderTable orders={data} />
     </main>
   )
 }

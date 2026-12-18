@@ -19,6 +19,6 @@ describe('App', () => {
 
     expect(screen.getByText('Loading…')).toBeInTheDocument()
     expect(await screen.findByText('Work Orders')).toBeInTheDocument()
-    expect(screen.getAllByRole('listitem')).toHaveLength(200)
+    expect(screen.getAllByRole('row')).toHaveLength(201)
   })
 })
